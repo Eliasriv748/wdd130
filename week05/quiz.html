@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A basic quiz covering HTML and CSS concepts.">
+    <meta name="author" content="Elias Rivera">
+    <title>HTML and CSS Quiz</title>
+    <link rel="stylesheet" href="styles/quiz_styles.css">
+</head>
+<body>
+    <main>
+        <h1>HTML and CSS Quiz</h1>
+        <form>
+            <label for="q1">1. What does CSS stand for?</label>
+            <input type="text" id="q1" name="q1">
+            <label for="q2">2. What is the difference between relative and absolute positioning?</label>
+            <textarea id="q2" name="q2" rows="4"></textarea>
+            <label for="q3">3. Which CSS selector selects all elements?</label>
+            <select id="q3" name="q3">
+                <option value="" selected disabled>Choose One...</option>
+                <option value="class">.</option>
+                <option value="id">#</option>
+                <option value="universal">*</option>
+            </select>
+            <label for="q4">4. How many heading levels exist in HTML?</label>
+            <input type="number" id="q4" name="q4" step="1">
+            <button type="submit">Submit Quiz</button>
+        </form>
+    </main>
+</body>
+</html>
