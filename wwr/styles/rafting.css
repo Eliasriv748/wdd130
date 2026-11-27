@@ -260,60 +260,71 @@ footer p {
 /* CONTACT PAGE */
 
 .contact-page {
-    padding: 20px;
+    background-color: #ffffff;
+    padding: 24px;
 }
 
-/* COMPANY INFORMATION */
+/* Company Information */
 
 .contact-info {
     text-align: center;
-    padding: 24px 0;
+    padding: 0 0 24px;
 }
 
 .contact-info h1 {
+    font-size: 1.8rem;
     color: var(--primary-color);
-    margin-bottom: 15px;
+    margin-bottom: 10px;
 }
 
 .contact-info address {
     font-style: normal;
-    line-height: 1.8;
+    font-size: 0.9rem;
+    line-height: 1.6;
 }
 
 .contact-info a {
-    color: var(--primary-color);
+    color: var(--accent1-color);
+    text-decoration: none;
 }
 
-/* CONTACT LAYOUT */
+.contact-info a:hover {
+    text-decoration: underline;
+}
+
+/* Map and Form */
 
 .contact-layout {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 24px;
+    gap: 32px;
+    margin-bottom: 28px;
     align-items: stretch;
-    margin-bottom: 24px;
 }
 
-/* GOOGLE MAP */
+.contact-map {
+    display: flex;
+}
 
 .contact-map iframe {
     display: block;
     width: 100%;
-    height: 100%;
-    min-height: 360px;
+    min-height: 340px;
     border: 0;
 }
 
-/* CONTACT FORM */
+/* Contact Form */
 
 .contact-form {
     display: grid;
-    gap: 15px;
+    gap: 12px;
+    font-size: 0.9rem;
+    min-width: 0;
 }
 
 .contact-field {
     display: grid;
-    grid-template-columns: 65px 1fr;
+    grid-template-columns: 65px minmax(0, 1fr);
     align-items: center;
     gap: 10px;
 }
@@ -323,27 +334,26 @@ footer p {
 .contact-form textarea {
     width: 100%;
     min-width: 0;
-    padding: 10px;
-    border: 1px solid var(--accent1-color);
-    border-radius: 4px;
-    font: inherit;
-    background-color: #ffffff;
+    padding: 8px 10px;
+    border: 1px solid #89948e;
+    background-color: var(--accent2-color);
     color: var(--accent1-color);
+    border-radius: 2px;
+    font: inherit;
 }
 
-/* RADIO BUTTONS */
+/* Message Purpose */
 
 .message-purpose {
+    border: 0;
     display: grid;
-    gap: 10px;
-    border: none;
-    padding: 5px 0;
+    gap: 8px;
     min-width: 0;
 }
 
 .message-purpose legend {
     font-weight: bold;
-    margin-bottom: 10px;
+    margin-bottom: 8px;
 }
 
 .message-purpose label,
@@ -359,26 +369,27 @@ footer p {
     flex-shrink: 0;
 }
 
-/* MESSAGE */
+/* Message */
 
 .contact-message {
     display: grid;
-    gap: 8px;
+    gap: 6px;
 }
 
 .contact-message textarea {
+    height: 90px;
     resize: vertical;
 }
 
-/* SUBMIT BUTTON */
+/* Submit Button */
 
 .contact-form button {
+    padding: 10px;
     width: 100%;
-    padding: 12px;
+    border: 0;
+    border-radius: 2px;
     background-color: var(--primary-color);
     color: #ffffff;
-    border: 0;
-    border-radius: 4px;
     font: inherit;
     font-weight: bold;
     cursor: pointer;
@@ -390,55 +401,62 @@ footer p {
 
 .contact-form :focus-visible {
     outline: 2px solid var(--primary-color);
-    outline-offset: 3px;
+    outline-offset: 2px;
 }
 
-/* EMPLOYEE PROFILES */
+/* Employee Profiles */
 
 .employee-section {
-    background-color: #ffffff;
+    background-color: var(--accent2-color);
+    border: 1px solid #d5d8d0;
+    padding: 20px;
     text-align: center;
-    margin-bottom: 16px;
+}
+
+.employee-section h2 {
+    font-size: 1.4rem;
+    margin-bottom: 18px;
 }
 
 .employee-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 20px;
+    gap: 24px;
 }
 
 .employee-grid img {
     display: block;
-    width: 100%;
-    max-width: 150px;
-    aspect-ratio: 1 / 1;
+    width: 120px;
+    height: 120px;
+    max-width: 100%;
     object-fit: cover;
     margin: 0 auto;
 }
 
 .employee-grid figcaption {
-    margin-top: 10px;
-    font-size: 0.9rem;
+    font-size: 0.85rem;
     line-height: 1.5;
+    margin-top: 8px;
 }
 
-/* CONTACT PAGE: SMALL SCREENS */
+/* Mobile Layout */
 
 @media (max-width: 600px) {
+    .contact-page {
+        padding: 16px;
+    }
+
     .contact-layout {
         grid-template-columns: 1fr;
+        gap: 20px;
     }
 
     .contact-map iframe {
-        height: 280px;
-        min-height: 280px;
+        height: 260px;
+        min-height: 260px;
     }
 
     .employee-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .contact-field {
         grid-template-columns: 1fr;
     }
 }
