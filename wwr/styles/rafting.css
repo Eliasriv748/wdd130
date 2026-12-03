@@ -220,6 +220,7 @@ section h2 {
 .trip-gallery img {
     display: block;
     width: 100%;
+    margin-bottom: 32px;
     height: 180px;
     object-fit: cover;
 }
