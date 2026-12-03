@@ -182,6 +182,76 @@ section h2 {
     font-weight: bold;
 }
 
+/* TRIPS */
+
+.trips > a {
+    display: block;
+    background-color: var(--primary-color);
+    color: #ffffff;
+    padding: 14px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    margin-bottom: 24px;
+}
+
+.trips > a:hover {
+    background-color: var(--accent1-color);
+}
+
+.trips {
+    background-color: #ffffff;
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+.trip-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
+    gap: 20px;
+}
+
+.trip-gallery p {
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+.trip-gallery img {
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.trip-gallery figcaption {
+    font-weight: bold;
+    color: var(--primary-color);
+    margin: 12px 0;
+}
+
+.trips table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 24px 0;
+}
+
+.trips th,
+.trips td {
+    border: 1px solid #d5d8d0;
+    padding: 12px;
+    text-align: left;
+}
+
+.trips th {
+    background-color: var(--primary-color);
+    color: #ffffff;
+}
+
+.trips tbody tr:nth-child(even) {
+    background-color: var(--accent2-color);
+}
+
 /* FOOTER */
 
 footer {
@@ -458,5 +528,23 @@ footer p {
 
     .employee-grid {
         grid-template-columns: 1fr;
+    }
+}
+
+/* TRIPS MOBILE LAYOUT */
+
+@media (max-width: 600px) {
+    .trip-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .trip-gallery img {
+        height: 220px;
+    }
+
+    .trips th,
+    .trips td {
+        padding: 8px;
+        font-size: 0.8rem;
     }
 }
