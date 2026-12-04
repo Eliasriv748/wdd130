@@ -91,3 +91,30 @@ footer {
     background-color: rgb(0 191 255 / 10%);
     color: rgb(0 0 0);
 }
+
+@media (max-width: 600px) {
+    .grid {
+        display: block;
+    }
+
+    main {
+        margin: 1rem;
+    }
+
+    aside {
+        width: auto;
+        margin: 1rem;
+    }
+
+    aside h2 {
+        position: static;
+    }
+
+    nav {
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        padding: 10px;
+    }
+}
