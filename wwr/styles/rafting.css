@@ -227,6 +227,11 @@ section h2 {
 .home-gallery p {
     line-height: 1.6;
     font-size: 0.95rem;
+    font-family: var(--body-font);
+    font-weight: normal;
+    color: var(--accent1-color);
+    margin-top: 8px;
+}
 }
 
 /* HOME MOBILE LAYOUT */
